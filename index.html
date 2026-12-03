@@ -2,153 +2,20 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bots'N'Roses - AI use cases from Nordic municipalities</title>
-<style>
-  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #fafafa; color: #222; }
-  header { padding: 2rem 1.5rem 1rem; text-align: center; }
-  header h1 { margin: 0; font-size: 2.2rem; }
-  header p { margin: .4rem 0 0; color: #666; }
-  .legend { text-align: center; font-size: .85rem; color: #555; margin-bottom: 1rem; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; padding: 0 1.5rem 2rem; max-width: 1200px; margin: 0 auto; }
-  .card { display: flex; flex-direction: column; background: #fff; border: 1px solid #ddd; border-radius: 10px; overflow: hidden; min-height: 240px; text-decoration: none; color: inherit; }
-  .card:hover { box-shadow: 0 3px 12px rgba(0,0,0,.12); }
-  .top { flex: 1; padding: 1rem; background: #f3e9ec; display: flex; flex-direction: column; justify-content: space-between; }
-  .top h2 { margin: 0; font-size: 1.25rem; }
-  .top .meta { font-size: .85rem; color: #555; }
-  .bottom { flex: 1; padding: 1rem; font-size: .95rem; line-height: 1.4; }
-  .tag { display: inline-block; font-size: .75rem; padding: .15rem .5rem; border-radius: 999px; color: #fff; margin-top: .5rem; width: fit-content; }
-  .finished { background: #2e7d32; }
-  .deploying { background: #ef6c00; }
-  .planned { background: #1565c0; }
-  .facts { margin: 0; padding: .6rem 1rem .8rem; border-top: 1px solid #eee; font-size: .78rem; line-height: 1.35; color: #555; display: grid; grid-template-columns: auto 1fr; gap: .15rem .6rem; }
-  .facts dt { font-weight: 600; color: #444; }
-  .facts dd { margin: 0; }
-  footer { text-align: center; font-size: .8rem; color: #888; padding-bottom: 2rem; }
-</style>
+<title>Bots'N'Roses has moved</title>
+<meta http-equiv="refresh" content="0; url=https://botsnroses.github.io/">
+<link rel="canonical" href="https://botsnroses.github.io/">
+<script>
+(function () {
+  var prefix = "/botsnroses";
+  var path = location.pathname;
+  if (path.indexOf(prefix) === 0) path = path.slice(prefix.length);
+  if (!path) path = "/";
+  location.replace("https://botsnroses.github.io" + path + location.search + location.hash);
+})();
+</script>
 </head>
 <body>
-<header>
-  <h1>Bots'N'Roses</h1>
-  <p>AI use cases from Nordic municipalities</p>
-</header>
-<div class="legend">
-  <span class="tag finished">Finished</span>
-  <span class="tag deploying">Under deployment</span>
-  <span class="tag planned">Planned</span>
-</div>
-<main class="grid">
-  <a class="card" href="https://www.vestreviken.no/fag-og-forskning/bildediagnostikk/kunstig-intelligens/">
-    <div class="top">
-      <h2>Vestre Viken Hospital Trust</h2>
-      <div class="meta">Norway · Health care (emergency radiology)</div>
-      <span class="tag finished">In use</span>
-    </div>
-    <div class="bottom">First Norwegian trust with AI in clinical radiology: suspected-fracture X-rays get an AI read in 1–2 minutes, so patients without injury can go home before radiologist review. In year one it analysed images from 31,000 patients and saved over 300 days of waiting.</div>
-    <dl class="facts"><dt>Cost</dt><dd>Not reported (Helse Sør-Øst granted NOK 4 million in autumn 2023 to help other trusts adopt it)</dd><dt>Duration</dt><dd>Procurement from 2020; in use at Bærum 29 Aug 2023 and at all five hospitals by 12 Dec 2023</dd><dt>Delivery</dt><dd>External commercial solution, validated and rolled out by the trust's in-house AI team</dd><dt>AI providers</dt><dd>Gleamer (BoneView); Philips/Blackford (AI platform)</dd></dl>
-  </a>
-
-  <a class="card" href="https://kajaani.fi/tiedotteet/kesan-joukkoistetut-katujen-kuntokartoitukset-olivat-menestys-huonokuntoisilla-kaduilla-valiaikaisia-korjaustoimenpiteita/">
-    <div class="top">
-      <h2>City of Kajaani</h2>
-      <div class="meta">Finland · Street maintenance</div>
-      <span class="tag finished">In use</span>
-    </div>
-    <div class="bottom">Residents filmed the 182 km street network with windscreen-mounted phones through a paid mobile game, and AI computer vision analysed the videos for pavement damage. The city rated 10.7% of streets in very poor condition, and the results feed maintenance planning. In June 2026 it ordered a one-year RoadAI licence for vehicle-mounted monitoring.</div>
-    <dl class="facts"><dt>Cost</dt><dd>2023 survey not reported; RoadAI licence €8,490 excl. VAT (Aug 2026 to Aug 2027)</dd><dt>Duration</dt><dd>Survey from 20 May 2023; licence Aug 2026 to Aug 2027</dd><dt>Delivery</dt><dd>External (Crowdsorsa and Vaisala), run by the city's municipal engineering unit</dd><dt>AI providers</dt><dd>Vaisala (RoadAI); Crowdsorsa (data collection)</dd></dl>
-  </a>
-
-  <a class="card" href="https://utveckling.sundsvall.se/initiativ/exempel-fran-vardagen/2023-08-16-fallsensorer-med-ai-teknik-minskar-fallolyckor-pa-norra-kajens-aldreboende">
-    <div class="top">
-      <h2>Sundsvall Municipality</h2>
-      <div class="meta">Sweden · Elderly care (nursing homes)</div>
-      <span class="tag finished">In use, scaled up</span>
-    </div>
-    <div class="bottom">Ceiling-mounted infrared AI sensors, with no camera or microphone, alert staff when a resident falls or does something that often comes before a fall. In the 20-resident pilot, falls dropped by 64% and later by 77%, according to the municipality. By Sep 2025, sensors were in 550 homes, about 60% of its nursing-home residences.</div>
-    <dl class="facts"><dt>Cost</dt><dd>Not reported</dd><dt>Duration</dt><dd>Pilot Jan to Sep 2023; 550 homes by Sep 2025</dd><dt>Delivery</dt><dd>External products, with the pilot and rollout led in-house</dd><dt>AI providers</dt><dd>Cogvis (pilot); RoomMate (Sensio) for the scale-up</dd></dl>
-  </a>
-
-  <a class="card" href="https://reykjavik.is/verkefnasogur/notendamidud-gervigreind">
-    <div class="top">
-      <h2>City of Reykjavík</h2>
-      <div class="meta">Iceland · Citizen services (city website)</div>
-      <span class="tag finished">In use</span>
-    </div>
-    <div class="bottom">An AI web assistant and AI answer summaries in site search on reykjavik.is answer only from the city's own content, in almost any language. In 2025 the assistant held about 9,000 conversations, and clicks on search results fell 17.5% as people got answers on screen.</div>
-    <dl class="facts"><dt>Cost</dt><dd>Not reported</dd><dt>Duration</dt><dd>Assistant live since Dec 2024; search summaries since Aug 2025; more AI work planned for 2026</dd><dt>Delivery</dt><dd>Not reported (led by the city's Web Division)</dd><dt>AI providers</dt><dd>Not reported; machine translation built on Miðeind's language technology</dd></dl>
-  </a>
-
-  <a class="card" href="https://www.keusote.fi/tekoalya-kokeillaan-sosiaalihuollon-asiakastyon-tukena/">
-    <div class="top">
-      <h2>Wellbeing Services County of Central Uusimaa (Keusote)</h2>
-      <div class="meta">Finland · Social services</div>
-      <span class="tag deploying">Under deployment (pilot)</span>
-    </div>
-    <div class="bottom">About 40 social-services professionals are piloting an AI feature that summarises a client's case notes and finds information across documents, for example to get a quick picture of a child's situation when a child-welfare notice arrives. Early feedback says it is much faster, though language and accuracy still need work. It makes no decisions.</div>
-    <dl class="facts"><dt>Cost</dt><dd>Not reported</dd><dt>Duration</dt><dd>Pilot in spring and autumn 2026, evaluated at the end of 2026</dd><dt>Delivery</dt><dd>External (built into the existing CGI client information system)</dd><dt>AI providers</dt><dd>CGI (ProConsona OMNI360 AI assistant, 'Kertoja')</dd></dl>
-  </a>
-
-  <a class="card" href="https://www.kk.dk/nyheder/koebenhavn-bekaemper-lange-sagsbehandlingstider-med-robotter">
-    <div class="top">
-      <h2>City of Copenhagen</h2>
-      <div class="meta">Denmark · Building permits</div>
-      <span class="tag finished">In use</span>
-    </div>
-    <div class="bottom">Six in-house software robots handle routine admin in building-permit cases, such as creating and closing cases, requesting missing documents and sending out decisions. Creating a case takes about 5 minutes instead of 40 to 45, and caseworkers still make every decision. Open cases fell from about 1,500 to 420 in 2023.</div>
-    <dl class="facts"><dt>Cost</dt><dd>Not reported (a further DKK 11.2m set aside for more digital solutions in building cases)</dd><dt>Duration</dt><dd>About two years of development, rolled out step by step in 2023</dd><dt>Delivery</dt><dd>In-house (KIT Robotics / Koncern IT)</dd><dt>AI providers</dt><dd>In-house; no external provider reported</dd></dl>
-  </a>
-
-  <a class="card" href="https://ki.norge.no/eksempler/ki-sentralbord">
-    <div class="top">
-      <h2>Vanylven Municipality</h2>
-      <div class="meta">Norway · Citizen services (switchboard)</div>
-      <span class="tag finished">In use</span>
-    </div>
-    <div class="bottom">An AI voice agent answers the municipal switchboard around the clock, using only an approved knowledge base. It books meetings, sends forms and links, and transfers callers, but makes no decisions. Every call is answered with no queue, and about 80% are resolved in the call itself.</div>
-    <dl class="facts"><dt>Cost</dt><dd>Not reported</dd><dt>Duration</dt><dd>Not reported</dd><dt>Delivery</dt><dd>External (commercial product; call data stored in the EU and deleted after 90 days)</dd><dt>AI providers</dt><dd>Snakk Teknologi AS (Snakk.ai)</dd></dl>
-  </a>
-
-  <a class="card" href="https://vard.skane.se/skanes-universitetssjukhus-sus/om-oss/nyheter/ai-stod-vid-brostcancerscreening-farre-missade-cancerfall/">
-    <div class="top">
-      <h2>Region Skåne</h2>
-      <div class="meta">Sweden · Health care (breast cancer screening)</div>
-      <span class="tag finished">Finished</span>
-    </div>
-    <div class="bottom">AI risk-scores every screening mammogram, so low-risk exams are read by one radiologist and high-risk exams by two. In the MASAI trial of about 106,000 women, it found 29% more cancers, cut reading workload by 44% and did not increase false positives.</div>
-    <dl class="facts"><dt>Cost</dt><dd>Not reported (trial funded by Cancerfonden, Lund University/ALF, RCC Samverkan and MAS Cancer)</dd><dt>Duration</dt><dd>Apr 2021 to Dec 2025 (enrolment to Dec 2022, final results Jan 2026)</dd><dt>Delivery</dt><dd>Research-led by Lund University and Skåne University Hospital, using a commercial AI product</dd><dt>AI providers</dt><dd>ScreenPoint Medical (Transpara)</dd></dl>
-  </a>
-
-  <a class="card" href="https://paatokset.hel.fi/fi/asia/hel-2026-019348">
-    <div class="top">
-      <h2>City of Helsinki</h2>
-      <div class="meta">Finland · Social, health and rescue services</div>
-      <span class="tag deploying">Under deployment</span>
-    </div>
-    <div class="bottom">An AI assistant drafts case notes from client conversations and, now integrated into the Apotti record system, puts the drafts straight into the records. After pilots in physiotherapy and occupational therapy, testing has expanded to units such as social services and student health care.</div>
-    <dl class="facts"><dt>Cost</dt><dd>€59,000 excl. VAT (trial) + €30,625.50 excl. VAT (Apotti integration work)</dd><dt>Duration</dt><dd>Pilot since late summer 2026; trial ongoing</dd><dt>Delivery</dt><dd>External (purchased); integration by Oy Apotti Ab</dd><dt>AI providers</dt><dd>Tandem Health AB</dd></dl>
-  </a>
-
-  <a class="card" href="https://www.journalia.no/files/rapport-eidskog-kommune-effektiv-tidsbruk-og-oppretthold-kvalitet-med-kunstig-intelligens-for-tale-til-utkast.pdf">
-    <div class="top">
-      <h2>Eidskog Municipality</h2>
-      <div class="meta">Norway · Care and mental health services</div>
-      <span class="tag finished">Finished pilot</span>
-    </div>
-    <div class="bottom">About 20 care staff dictate their work and AI turns it into draft notes. Documentation time fell 61% in the Jan to Jun 2026 pilot (Journalia).</div>
-    <dl class="facts"><dt>Cost</dt><dd>Not reported</dd><dt>Duration</dt><dd>Pilot Jan to Jun 2026</dd><dt>Delivery</dt><dd>External</dd><dt>AI providers</dt><dd>Journalia</dd></dl>
-  </a>
-
-  <a class="card" href="https://lemvig.dk/nyheder/2025/jan/lemvig-kommune-foerst-i-danmark-med-ai-baseret-hjemmeplejeplanlaegning">
-    <div class="top">
-      <h2>Lemvig Municipality</h2>
-      <div class="meta">Denmark · Home care</div>
-      <span class="tag finished">In use since Jan 2025</span>
-    </div>
-    <div class="bottom">AI plans home-care visits and routes (Pondoo with KMD). Pilot figures showed 44% fewer kilometres driven and 8% better care continuity.</div>
-    <dl class="facts"><dt>Cost</dt><dd>Not reported</dd><dt>Duration</dt><dd>In use since Jan 2025</dd><dt>Delivery</dt><dd>External</dd><dt>AI providers</dt><dd>Pondoo with KMD</dd></dl>
-  </a>
-
-</main>
-<footer>Facts only, from public sources. Planned and in-progress cases are rechecked about monthly.</footer>
+<p>Bots'N'Roses has moved to <a href="https://botsnroses.github.io/">https://botsnroses.github.io/</a>.</p>
 </body>
 </html>
